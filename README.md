@@ -22,6 +22,7 @@ Vedic Astrology, traditionally known as **Jyotish** (the science of light), is a
 
 *User-friendly tools to generate Vedic birth charts, Nakshatra details, and Dasha timelines.*
 
+*   [Suanleb](https://suanlem.asia/) - Browser-based Vedic astrology readings backed by real calculation libraries, saved history, and transparent methodology; also includes Bazi and Tarot.
 *   [Yuanyu Vedic Astrology Calculator](https://www.yuanyucore.com) - A modern, accurate Kundali generator calculating Ascendant (Lagna), Nakshatras, Vimshottari Dasha periods, and planetary planetary positions using the Lahiri Ayanamsa.
 *   [Drik Panchang](https://www.drikpanchang.com/) - A widely used resource for Hindu calendar calculations, Panchangam, and basic planetary positions.
 
