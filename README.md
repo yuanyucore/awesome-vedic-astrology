@@ -31,6 +31,7 @@ Vedic Astrology, traditionally known as **Jyotish** (the science of light), is a
 
 *   [pyswisseph](https://github.com/astronexus/pyswisseph) - Python bindings for the Swiss Ephemeris. It is highly accurate and supports sidereal calculations using various Ayanamsas (Lahiri, Raman, Fagan-Bradley, etc.) required for Jyotish.
 *   [flatlib](https://github.com/flatlib/flatlib) - A Python library for traditional astrology calculations, which can be configured for Vedic systems.
+*   [Vedaksha](https://github.com/arthiqlabs/vedaksha) - Clean-room Vedic astrology computation engine for Rust, Python and WebAssembly, covering kundali, panchanga, dashas, vargas, shadbala, ashtakavarga, transits and muhurta with an optional self-hosted MCP server.
 *   [sweph (npm)](https://www.npmjs.com/package/sweph) - Node.js wrapper for the Swiss Ephemeris, allowing web developers to calculate accurate astronomical data for Vedic charts.
 
 ## Educational Resources
